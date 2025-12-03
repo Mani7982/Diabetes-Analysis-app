@@ -84,7 +84,7 @@ model = models[model_choice]
 # --- Accuracy Metric ---
 acc = accuracy_score(y_test, model.predict(X_test))
 st.title("🩺 Diabetes Prediction & Interactive Dashboard")
-st.markdown("**Author:** Manisha & Phoung")
+st.markdown("**Author:** Manisha")
 st.metric(label=f"✅ {model_choice} Accuracy", value=f"{acc*100:.2f}%")
 
 # --- Dataset Preview ---
